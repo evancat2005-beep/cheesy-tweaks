@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cheesy Tweaks – Cheap Optimization Packs</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0f1115;
+      color: #f2f2f2;
+    }
+    header {
+      background: #ffcc00;
+      color: #000;
+      padding: 20px;
+      text-align: center;
+      font-size: 2rem;
+      font-weight: bold;
+    }
+    .tagline {
+      text-align: center;
+      margin-top: 5px;
+      font-size: 1.1rem;
+      color: #ddd;
+    }
+    .container {
+      max-width: 1000px;
+      margin: auto;
+      padding: 20px;
+    }
+    .pack {
+      background: #1a1d24;
+      margin: 20px 0;
+      padding: 20px;
+      border-radius: 12px;
+      border: 2px solid #333;
+    }
+    .pack h2 {
+      margin-top: 0;
+      font-size: 1.6rem;
+      color: #ffcc00;
+    }
+    .price {
+      font-size: 1.3rem;
+      color: #00ff99;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+    ul {
+      line-height: 1.6;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: #777;
+      margin-top: 40px;
+    }
+    /* Animations */
+    .fade-in {animation: fadeIn 1s ease forwards;opacity:0;}
+    @keyframes fadeIn {to {opacity:1;}}
+
+    .buy-btn {
+      display:inline-block;
+      margin-top:15px;
+      padding:10px 22px;
+      background:#ffcc00;
+      color:#000;
+      border-radius:8px;
+      font-weight:700;
+      text-decoration:none;
+      transition:0.3s;
+    }
+    .buy-btn:hover {background:#ffdd44;}
+
+    body {background-image:url('https://i.imgur.com/7qHkvJr.png');background-size:cover;background-attachment:fixed;}
+  </style>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Montserrat', sans-serif;
+      background: #0c0e12;
+      color: #f2f2f2;
+    }
+    header {
+      background: linear-gradient(90deg, #ffcc00, #ffdd44);
+      color: #000;
+      padding: 25px;
+      text-align: center;
+      font-size: 2.5rem;
+      font-weight: 700;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+    }
+    .tagline {
+      text-align: center;
+      margin-top: 10px;
+      font-size: 1.3rem;
+      color: #e6e6e6;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      margin-top: 20px;
+    }
+    nav a {
+      color: #ffcc00;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1.1rem;
+      transition: 0.3s;
+    }
+    nav a:hover {
+      color: #ffffff;
+    }
+    .hero {
+      text-align: center;
+      padding: 50px 20px;
+      background: url('https://i.imgur.com/O8yO7nD.png') center/cover no-repeat;
+      background-size: cover;
+    }
+    .hero h1 {
+      font-size: 3rem;
+      font-weight: 700;
+      color: #ffcc00;
+      text-shadow: 0 0 10px #000;
+    }
+    .hero p {
+      font-size: 1.4rem;
+      max-width: 700px;
+      margin: auto;
+      color: #fff;
+      text-shadow: 0 0 10px #000;
+    }
+    .btn-main {
+      margin-top: 20px;
+      padding: 12px 26px;
+      background: #ffcc00;
+      border-radius: 10px;
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: #000;
+      text-decoration: none;
+      display: inline-block;
+      transition: 0.3s;
+    }
+    .btn-main:hover {
+      background: #ffdd44;
+    }
+  </style>
+</head>
+<body>
+  <header>🧀 Cheesy Tweaks</header>
+  <nav>
+    <a href="#shop">Shop</a>
+    <a href="#contact">Contact</a>
+    <a href="#about">About</a>
+    <a href="https://discord.gg/7VWQB7ySxs" target="_blank">Join Discord</a></a>
+  </nav>
+
+  <div class="hero">
+    <h1>MAX FPS • LOW PING • ZERO DELAY</h1>
+    <p>Professional PC Optimization Packs at the Cheapest Prices Online – Guaranteed Performance.</p>
+    <a class="btn-main" href="#shop">Browse Packs</a>
+  </div>
+
+  <header>🧀 Cheesy Tweaks</header>
+  <div class="tagline">Max FPS • Low Ping • Tournament Safe — Also the SAME tweaks pros use, but cheaper</div>
+
+  <div class="container">
+    <div class="pack">
+      <h2>Ultra Premium Pack</h2>
+      <div class="price">$45</div>
+      <ul>
+        <li>Deep FPS optimization (CMD + PowerShell)</li>
+        <li>Tournament-safe network tuning</li>
+        <li>NVIDIA + Windows + BIOS tweaks</li>
+        <li>Startup & background cleanup</li>
+        <li>Apple Ethernet + Hotspot optimization</li>
+        <li>Personalized FPS config for ALL games</li>
+        <li>Remote help included</li>
+      </ul>
+      <a class="buy-btn" href="https://discord.gg/7VWQB7ySxs" target="_blank">Buy Now</a>
+    </div>
+
+    <div class="pack">
+      <h2>Advanced Elite Pack</h2>
+      <div class="price">$30</div>
+      <ul>
+        <li>Full FPS pack</li>
+        <li>Network latency boost</li>
+        <li>Windows 10/11 performance setup</li>
+        <li>NVIDIA optimization</li>
+        <li>Registry FPS tweaks</li>
+        <li>Custom Fortnite settings</li>
+      </ul>
+      <a class="buy-btn" href="https://discord.gg/7VWQB7ySxs" target="_blank">Buy Now</a>
+    </div>
+
+    <div class="pack">
+      <h2>Advanced Pack</h2>
+      <div class="price">$20</div>
+      <ul>
+        <li>FPS boost (CMD/PowerShell)</li>
+        <li>Safe network tweaks</li>
+        <li>Windows service optimization</li>
+        <li>Safe debloat</li>
+        <li>NVIDIA + graphics tuning</li>
+      </ul>
+      <a class="buy-btn" href="https://discord.gg/7VWQB7ySxs" target="_blank">Buy Now</a>
+    </div>
+
+    <div class="pack">
+      <h2>Basic Optimization Pack</h2>
+      <div class="price">$10</div>
+      <ul>
+        <li>Basic FPS commands</li>
+        <li>DNS + network improvements</li>
+        <li>Startup cleanup</li>
+        <li>Power plan optimization</li>
+        <li>GPU priority tuning</li>
+      </ul>
+      <a class="buy-btn" href="https://discord.gg/7VWQB7ySxs" target="_blank">Buy Now</a>
+    </div>
+
+    <div class="pack">
+      <h2>Starter Pack</h2>
+      <div class="price">$5</div>
+      <ul>
+        <li>Basic FPS settings</li>
+        <li>Basic network settings</li>
+        <li>Power plan setup</li>
+        <li>Temp cleanup</li>
+      </ul>
+      <a class="buy-btn" href="https://discord.gg/7VWQB7ySxs" target="_blank">Buy Now</a>
+    </div>
+
+    <div class="pack">
+      <h2>Add‑Ons</h2>
+      <ul>
+        <li>Remote Optimization — <span class="price">+$15</span></li>
+        <li>Fortnite Tournament Stability Fix — <span class="price">+$10</span></li>
+        <li>GPU Overclock (MSI Afterburner) — <span class="price">+$8</span></li>
+        <li>Network Deep Clean — <span class="price">+$10</span></li>
+      </ul>
+      <a class="buy-btn" href="https://discord.gg/7VWQB7ySxs" target="_blank">Buy Now</a>
+    </div>
+  </div>
+
+  <footer>© 2025 Cheesy Tweaks — All Rights Reserved</footer>
+
+<!-- Contact Section -->
+<section id="contact" style="padding:40px;text-align:center;background:#111318;margin-top:40px;">
+  <h2 style="color:#ffcc00;font-size:2rem;font-weight:700;">Contact Us</h2>
+  <p style="max-width:600px;margin:auto;color:#ccc;font-size:1.1rem;">Need help or want to order a pack? Reach out anytime!</p>
+  <a href="https://discord.gg/7VWQB7ySxs" target="_blank" style="display:inline-block;margin-top:15px;padding:12px 25px;background:#ffcc00;color:#000;font-weight:700;border-radius:10px;text-decoration:none;font-size:1.2rem;">Join Discord</a>
+</section>
+
+<!-- About Section -->
+<section id="about" style="padding:50px;text-align:center;background:#0e1015;">
+  <h2 style="color:#ffcc00;font-size:2rem;font-weight:700;">About Cheesy Tweaks</h2>
+  <p style="max-width:700px;margin:auto;font-size:1.2rem;color:#ddd;">Cheesy Tweaks was created to give gamers the highest performance possible – without high prices. We specialize in FPS boosting, network optimization, zero-delay tweaks, and pro‑level tournament safety.</p>
+</section>
+
+</body>
+</html>
